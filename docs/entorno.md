@@ -57,4 +57,4 @@ Captura de Mis finanzas abierta sin datos en el emulador Medium_Phone_API_37.0, 
 
 **¿Qué necesita internet durante la preparación y qué podrá funcionar sin internet después de instalar la aplicación?**
 
-(Responde con tus propias palabras.)
+Lo único que requiere internet es descargar la app y lo necesario para prepararla, como en mi caso desde GitHub. Después, todo lo demás funciona completamente offline: una vez instalada en el teléfono, todo se guarda en el mismo teléfono, como los gastos y los ingresos.
