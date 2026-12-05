@@ -40,8 +40,8 @@ Aplicación móvil para registrar ingresos y gastos, consultar movimientos, defi
 ## Instalación desde un clon limpio
 
 ```bash
-git clone https://github.com/TU_USUARIO/finanzas-personales-flutter-hive.git
-cd finanzas-personales-flutter-hive
+git clone https://github.com/RyogaAqua/finanzas_personales.git
+cd finanzas_personales
 flutter pub get
 flutter run
 ```

@@ -3,6 +3,8 @@ import 'package:hive_flutter/hive_flutter.dart';
 import 'home.dart';
 import 'store.dart';
 
+/// Punto de entrada: inicia Hive y abre las dos cajas antes de mostrar la app.
+/// Si no se pueden abrir los datos, muestra un mensaje de error.
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   try {
@@ -23,6 +25,7 @@ Future<void> main() async {
   }
 }
 
+/// Configura el tema de la app y abre la pantalla principal.
 class FinanceApp extends StatelessWidget {
   const FinanceApp({super.key, required this.store});
   final FinanceStore store;

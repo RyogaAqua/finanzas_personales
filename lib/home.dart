@@ -4,6 +4,8 @@ import 'domain.dart';
 import 'movement_form.dart';
 import 'store.dart';
 
+/// Pantalla principal con selector de mes y cuatro secciones:
+/// Inicio, Historial, Presupuesto y Reportes.
 class HomePage extends StatefulWidget {
   const HomePage({super.key, required this.store});
   final FinanceStore store;
@@ -12,6 +14,8 @@ class HomePage extends StatefulWidget {
 }
 
 class _HomePageState extends State<HomePage> {
+  /// Estado temporal de la interfaz (no se guarda en Hive):
+  /// mes seleccionado, pestaña activa y filtros del historial.
   DateTime month = DateTime(DateTime.now().year, DateTime.now().month);
   int tab = 0;
   String query = '';
@@ -22,6 +26,7 @@ class _HomePageState extends State<HomePage> {
   void message(String text) =>
       ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(text)));
 
+  /// Ejecuta una operación y muestra un aviso si falla.
   Future<void> perform(Future<void> Function() action) async {
     try {
       await action();
@@ -32,6 +37,7 @@ class _HomePageState extends State<HomePage> {
     }
   }
 
+  /// Abre el formulario: sin movimiento crea uno nuevo; con movimiento lo edita.
   Future<void> edit([Movement? item]) async {
     final now = DateTime.now();
     await Navigator.push<void>(
@@ -44,6 +50,7 @@ class _HomePageState extends State<HomePage> {
         ));
   }
 
+  /// Pide confirmación antes de eliminar un movimiento.
   Future<void> delete(Movement item) async {
     final accepted = await showDialog<bool>(
         context: context,
@@ -62,6 +69,7 @@ class _HomePageState extends State<HomePage> {
     if (accepted == true) await perform(() => store.delete(item.id!));
   }
 
+  /// Diálogo para añadir una categoría; la validación la hace el repositorio.
   Future<void> addCategory() async {
     final name = await showDialog<String>(
         context: context,
@@ -78,6 +86,7 @@ class _HomePageState extends State<HomePage> {
     }
   }
 
+  /// Diálogo para definir el presupuesto del mes seleccionado.
   Future<void> setBudget() async {
     final selectedMonth = month;
     final value = await showDialog<String>(
@@ -117,6 +126,7 @@ class _HomePageState extends State<HomePage> {
             onPressed: () => delete(m)),
       ));
 
+  /// Inicio: ingresos, gastos, balance del mes y últimos 5 movimientos.
   Widget summary(List<Movement> items) => Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
@@ -133,6 +143,7 @@ class _HomePageState extends State<HomePage> {
         ],
       );
 
+  /// Historial: combina búsqueda por texto, filtro de tipo y de categoría.
   Widget history(List<Movement> items) {
     final filtered = items
         .where((m) =>
@@ -174,6 +185,8 @@ class _HomePageState extends State<HomePage> {
     ]);
   }
 
+  /// Presupuesto: límite, gastado, disponible o exceso.
+  /// La barra se limita a 100%; si no hay presupuesto no divide entre cero.
   Widget budget(List<Movement> items) {
     final limit = store.budget(month);
     final spent = total(items, 'gasto');
@@ -204,6 +217,7 @@ class _HomePageState extends State<HomePage> {
     ]);
   }
 
+  /// Reportes: gastos por categoría y comparación con el mes anterior.
   Widget reports(List<Movement> items) {
     final groups = expensesByCategory(items).entries.toList()
       ..sort((a, b) => b.value.compareTo(a.value));
@@ -237,6 +251,8 @@ class _HomePageState extends State<HomePage> {
   }
 
   @override
+  /// Escucha las dos cajas de Hive: cuando cambian los datos,
+  /// la pantalla se reconstruye sola con los valores nuevos.
   Widget build(BuildContext context) => ListenableBuilder(
         listenable: Listenable.merge([
           store.movements.listenable(),
@@ -302,6 +318,7 @@ class _HomePageState extends State<HomePage> {
       );
 }
 
+/// Diálogo simple con un campo de texto (categoría o presupuesto).
 class _ValueDialog extends StatefulWidget {
   const _ValueDialog(
       {required this.title, required this.label, this.numeric = false});

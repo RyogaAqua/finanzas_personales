@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'domain.dart';
 import 'store.dart';
 
+/// Formulario para crear o editar un movimiento.
+/// Si recibe [item], precarga sus datos y conserva su id (modo edición).
 class MovementForm extends StatefulWidget {
   const MovementForm(
       {super.key, required this.store, this.item, required this.initialDate});
@@ -37,12 +39,16 @@ class _MovementFormState extends State<MovementForm> {
   }
 
   @override
+
+  /// Libera los controladores de texto para no dejar memoria ocupada.
   void dispose() {
     amount.dispose();
     note.dispose();
     super.dispose();
   }
 
+  /// Valida el formulario y guarda mediante el repositorio.
+  /// El botón se desactiva mientras guarda para evitar envíos repetidos.
   Future<void> save() async {
     if (!formKey.currentState!.validate()) return;
     setState(() => saving = true);
@@ -59,7 +65,8 @@ class _MovementFormState extends State<MovementForm> {
     } catch (_) {
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
-          const SnackBar(content: Text('No se pudo guardar. Intenta otra vez.')),
+          const SnackBar(
+              content: Text('No se pudo guardar. Intenta otra vez.')),
         );
       }
     } finally {
