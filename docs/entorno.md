@@ -47,9 +47,11 @@ flutter emulators --launch Medium_Phone_API_37.0
 flutter run -d emulator-5554
 ```
 
-## Captura de la aplicación inicial
+## Aplicación ejecutándose en el emulador
 
-![Aplicación inicial](capturas/app-inicial.png)
+Captura de Mis finanzas corriendo en el emulador Medium_Phone_API_37.0, como evidencia de que el entorno funciona.
+
+![Aplicación en el emulador](capturas/app-inicial.png)
 
 ## Pregunta de comprensión
 
