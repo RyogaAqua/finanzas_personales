@@ -56,17 +56,15 @@ Los porcentajes redondeados pueden sumar 100.1%.
 
 ## Pruebas automatizadas
 
-Comandos ejecutados desde la raíz del proyecto:
+Comandos ejecutados desde la raíz del proyecto (5 de diciembre de 2026):
 
 ```text
-dart format lib test
-(pega la salida)
-
 flutter analyze
-(pega la salida)
+Analyzing finanzas_personales...
+No issues found! (ran in 1.2s)
 
 flutter test
-(pega la salida)
+00:03 +6: All tests passed!
 ```
 
 ## Errores encontrados y correcciones

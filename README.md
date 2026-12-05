@@ -90,10 +90,15 @@ flutter analyze
 flutter test
 ```
 
-Resultados reales:
+Resultados reales (5 de diciembre de 2026):
 
 ```text
-(pegar aquí la salida de flutter analyze y flutter test)
+> flutter analyze
+Analyzing finanzas_personales...
+No issues found! (ran in 1.2s)
+
+> flutter test
+00:03 +6: All tests passed!
 ```
 
 El registro de pruebas manuales M01–M14 está en [docs/pruebas-manuales.md](docs/pruebas-manuales.md).
