@@ -3,7 +3,8 @@
 Aplicación móvil para registrar ingresos y gastos, consultar movimientos, definir un presupuesto mensual y analizar los gastos por categoría. Los datos se guardan en el dispositivo con Hive y funcionan sin conexión.
 
 - **Autor:** Emmanuel A. Argüelles Ocasio
-- **Curso y sección:** _(completar)_
+- **Curso y sección:** COMP2850 Mobile Computing — 202710.67609
+- **Profesor:** Prof. Javier Alexis Dastas Méndez
 - **Propósito:** proyecto individual guiado del curso de desarrollo de aplicaciones móviles (Flutter/Dart).
 
 ## Funciones implementadas
@@ -119,5 +120,6 @@ El registro de pruebas manuales M01–M14 está en [docs/pruebas-manuales.md](do
 
 ## Entrega
 
+- Repositorio: https://github.com/RyogaAqua/finanzas_personales
 - Video de presentación: _(enlace)_
 - Etiqueta de entrega: `v1.0.0`
