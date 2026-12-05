@@ -1,8 +1,8 @@
 # Registro de pruebas manuales
 
-Dispositivo:
-Sistema operativo:
-Versión de Flutter:
+Dispositivo: emulador Android Medium_Phone_API_37.0 (API 37)
+Sistema operativo: Windows 11
+Versión de Flutter: 3.47.5 (stable)
 
 > Ejecuta cada caso en el dispositivo. Anota el resultado real, la fecha y la
 > evidencia (nombre de la captura en `docs/capturas/`). No marques "Aprobado"

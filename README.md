@@ -33,10 +33,10 @@ Aplicación móvil para registrar ingresos y gastos, consultar movimientos, defi
 
 ## Versiones y plataforma probada
 
-- Flutter: _(pegar `flutter --version`)_ — requiere Flutter 3.35 o posterior (`DropdownButtonFormField.initialValue`).
-- Dart: _(completar)_
+- Flutter: 3.47.5 (canal stable) — requiere Flutter 3.35 o posterior (`DropdownButtonFormField.initialValue`).
+- Dart: 3.13.4 (DevTools 2.60.0)
 - Dependencias: `hive: 2.2.3`, `hive_flutter: 1.1.0` (bloqueadas en `pubspec.lock`).
-- Plataforma y dispositivo probados: _(p. ej. Android 14, emulador Pixel 7)_
+- Plataforma y dispositivo probados: Android, emulador Medium_Phone_API_37.0 (API 37), en Windows 11
 
 ## Instalación desde un clon limpio
 
@@ -121,7 +121,7 @@ El registro de pruebas manuales M01–M14 está en [docs/pruebas-manuales.md](do
 - Tutorial *Mis finanzas — Flutter y Hive* del curso; el código se basa en la implementación de referencia de su anexo.
 - [Documentación de Flutter](https://docs.flutter.dev/) y [referencia de Flutter CLI](https://docs.flutter.dev/reference/flutter-cli).
 - [hive](https://pub.dev/packages/hive) y [hive_flutter](https://pub.dev/packages/hive_flutter).
-- Ayuda utilizada: _(indicar cualquier otra ayuda, incluida asistencia de IA)_
+- Ayuda utilizada: Claude (asistente de IA de Anthropic) para revisar el proyecto, añadir comentarios de documentación al código, completar el README y preparar la explicación del video.
 
 ## Entrega
 
