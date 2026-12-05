@@ -10,7 +10,7 @@ Versión de Flutter: 3.47.5 (stable)
 
 | Caso | Acción | Resultado esperado | Resultado real | Fecha | Evidencia | Estado |
 |------|--------|--------------------|----------------|-------|-----------|--------|
-| M01 | Abrir instalación vacía | Ceros y mensajes claros; sin errores | Tras borrar el almacenamiento de la app: totales en $0.00 y mensajes de estado vacío en las 4 secciones; sin errores | 05/12/2026 | Emulador | Aprobado |
+| M01 | Abrir instalación vacía | Ceros y mensajes claros; sin errores | Tras borrar el almacenamiento de la app: totales en $0.00 y mensajes de estado vacío en las 4 secciones; sin errores | 05/12/2026 | Emulador; captura docs/capturas/app-inicial.png | Aprobado |
 | M02 | Registrar ingreso y gasto | Historial y resumen se actualizan | Ingreso $1500.00 (Salario) y gasto $85.00 (Alimentación) aparecen en Inicio e Historial; balance $1415.00 | 05/12/2026 | Emulador | Aprobado |
 | M03 | Introducir vacío, 0, -5, abc y 2.345 | Rechaza cantidades inválidas | Vacío, 0, -5, abc y 2.345 rechazados; el formulario no se cierra y muestra el mensaje de validación | 05/12/2026 | Emulador | Aprobado |
 | M04 | Editar un gasto | Cambian importe y totales; no se duplica | Gasto cambiado de $85.00 a $90.00; sigue habiendo 2 movimientos y los totales se actualizan | 05/12/2026 | Emulador | Aprobado |

@@ -49,7 +49,7 @@ flutter run -d emulator-5554
 
 ## Aplicación ejecutándose en el emulador
 
-Captura de Mis finanzas corriendo en el emulador Medium_Phone_API_37.0, como evidencia de que el entorno funciona.
+Captura de Mis finanzas abierta sin datos en el emulador Medium_Phone_API_37.0, como evidencia de que el entorno funciona.
 
 ![Aplicación en el emulador](capturas/app-inicial.png)
 
