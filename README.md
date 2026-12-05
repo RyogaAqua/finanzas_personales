@@ -121,7 +121,7 @@ El registro de pruebas manuales M01–M14 está en [docs/pruebas-manuales.md](do
 - Tutorial *Mis finanzas — Flutter y Hive* del curso; el código se basa en la implementación de referencia de su anexo.
 - [Documentación de Flutter](https://docs.flutter.dev/) y [referencia de Flutter CLI](https://docs.flutter.dev/reference/flutter-cli).
 - [hive](https://pub.dev/packages/hive) y [hive_flutter](https://pub.dev/packages/hive_flutter).
-- Ayuda utilizada: Claude (asistente de IA de Anthropic) para revisar el proyecto, añadir comentarios de documentación al código, completar el README y preparar la explicación del video.
+- Ayuda utilizada: Claude (asistente de IA de Anthropic) para revisar el proyecto, añadir comentarios de documentación al código, completar el README, generar los bocetos (wireframes) de las pantallas y preparar la explicación del video.
 
 ## Entrega
 
