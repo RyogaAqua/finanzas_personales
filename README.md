@@ -126,5 +126,5 @@ El registro de pruebas manuales M01–M14 está en [docs/pruebas-manuales.md](do
 ## Entrega
 
 - Repositorio: https://github.com/RyogaAqua/finanzas_personales
-- Video de presentación: _(enlace)_
+- Video de presentación: https://youtu.be/3FFnhsBCLwc
 - Etiqueta de entrega: `v1.0.0`
